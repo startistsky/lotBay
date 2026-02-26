@@ -1,0 +1,483 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #555;
+    color: white;
+    font-size: 18pt;
+}
+
+.navbar {
+    background-color: #333;
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 28pt;
+    font-weight: bold;
+}
+
+.logo span {
+    color: lightgreen;
+}
+
+.logo .bay {
+    color: white;
+}
+
+.search-bar {
+    width: 60%;
+    margin: 0 20px;
+}
+
+.search-bar input {
+    width: 100%;
+    padding: 10px;
+    font-size: 18pt;
+}
+
+.nav-icons {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.nav-icons a {
+    color: white;
+    text-decoration: none;
+    font-size: 12pt;
+}
+
+.nav-icons a:hover {
+    text-decoration: underline;
+}
+
+.nav-icons h4 {
+    font-size: 12px;
+    color: white;
+}
+
+.nav-icons img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid #ddd;
+
+}
+
+.main-content {
+    text-align: center;
+    margin-top: 100px;
+}
+
+.main-content p {
+    font-size: 22pt;
+    margin: 20px 0;
+}
+
+.main-content button {
+    margin: 15px;
+    padding: 16px 60px;
+    font-size: 20pt;
+    border: none;
+    border-radius: 8px;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+
+.center-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 150px);
+}
+
+.card {
+    background-color: #d3d3d3;
+    padding: 70px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.card h2 {
+    margin-bottom: 10px;
+    font-size: 28px;
+    color: #333;
+}
+
+.card p {
+    font-size: 18px;
+    color: #222;
+}
+
+/* register css */
+.title {
+    color: lightgreen;
+}
+.register_parent_container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+
+    width:600px;
+    padding: 30px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    background-color: #777;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    margin: 100px auto;
+    height: auto;
+}
+.title, .content {
+    /*margin-bottom: 10px; */
+    text-align: center;
+}
+.content label, input {
+    margin-bottom: 15px;
+}
+.content input {
+    width: 300px;
+}
+.register_button {
+    margin-top: 30px;
+    padding: 10px 30px;
+    cursor: pointer;
+    border-radius: 4px;
+    border: none;
+    font-size: 18px;
+    background-color: lightgreen;
+    font-weight: bold;
+    color: #555;
+}
+.register_button:hover {
+    background-color: #333;
+}
+.register_parent_container label {
+    font-size: 18px;
+}
+
+/*revise index.jsp*/
+.nav-icons {
+    font-size: 5px;
+}
+.nav-icons a{
+    font-size: 16px;
+    padding: 8px;
+}
+
+.login_parent_container {
+    background-color: #777;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    padding: 40px;
+    width: 500px;
+    margin: 100px auto;
+    color: lightgreen;
+    text-align: center;
+}
+
+.login_button {
+    background-color: lightgreen !important;
+    color: #333 !important;
+    padding: 12px 24px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+}
+
+.login_label {
+    color: white;
+}
+
+.log_out {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    color: green;
+    padding: 20px;
+    margin: 10px;
+    z-index: 1000;
+}
+
+.info_ul {
+    width: 100%;
+    max-width: 600px;
+    padding: 30px;
+    margin: 100px auto;
+    border-radius: 10px;
+    box-shadow: 0 2px 15px;
+}
+
+.info_h2 {
+    color: lightgreen;
+    margin-bottom: 25px;
+    font-size: 24px;
+    border-bottom: 2px;
+    padding-bottom: 10px;
+    width: 100%;
+    margin-left: 10pt;
+    text-align: center;
+}
+
+.info_li {
+    margin-bottom: 15px;
+    padding: 40px;
+    border-bottom: 1px solid #eee;
+    font-size: 16px;
+    text-align: left;
+}
+.info_button {
+    background-color: lightgreen;
+    color: #333;
+    padding: 12px 24px;
+    margin-bottom: 200px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+}
+
+.nav-button {
+    background-color: lightgreen;
+    color: #333;
+    padding: 8px 16px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.nav-button:hover {
+    background-color: #90EE90;
+    text-decoration: none;
+}
+
+.cart-container {
+    margin: 30px auto;
+    max-width: 1000px;
+    background-color: #777;
+    padding: 30px;
+    border-radius: 8px;
+    color: white;
+}
+
+.cart-table {
+    width: 100%;
+    background-color: white;
+    color: #333;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.cart-table th, .cart-table td {
+    padding: 12px;
+    border-bottom: 1px solid #ccc;
+    text-align: left;
+}
+
+.cart-table th {
+    background-color: #f0f0f0;
+}
+
+.empty-cart {
+    color: #ffcccc;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.total-price {
+    margin-top: 20px;
+    color: lightgreen;
+}
+
+.btn-remove {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-remove:hover {
+    background-color: #c82333;
+}
+
+.btn-order {
+    background-color: lightgreen;
+    color: #333;
+    font-weight: bold;
+    padding: 10px 20px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-order:hover {
+    background-color: #90EE90;
+}
+
+
+ body {
+     background-color: #555;
+     color: white;
+     font-family: Arial, sans-serif;
+     font-size: 16pt;
+     margin: 0;
+     padding: 0;
+ }
+
+.confirmation-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.confirmation-container h1 {
+    color: lightgreen;
+    margin-bottom: 20px;
+}
+
+.confirmation-container p {
+    margin-bottom: 20px;
+}
+
+.button-group {
+    display: flex;
+    gap: 20px;
+}
+
+.button-group form {
+    display: inline-block;
+}
+
+.button-group button {
+    padding: 10px 20px;
+    font-size: 14pt;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.button-proceed {
+    background-color: lightgreen;
+    color: #333;
+}
+
+.button-cancel {
+    background-color: #ff4444;
+    color: white;
+}
+
+.button-back {
+    background-color: #aaa;
+    color: #333;
+}
+
+.button-group button:hover {
+    opacity: 0.9;
+}
+
+ body {
+     background-color: #555;
+     color: white;
+     font-family: Arial, sans-serif;
+     padding: 40px;
+ }
+
+h2 {
+    color: lightgreen;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #eee;
+    color: #333;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+.filter-form {
+    margin-bottom: 20px;
+}
+
+.filter-form input {
+    padding: 5px 10px;
+    margin-right: 10px;
+}
+
+.filter-form button {
+    padding: 5px 15px;
+    background: lightgreen;
+    border: none;
+    color: #333;
+    cursor: pointer;
+}
+
+.back-button {
+    margin-top: 20px;
+    background: #999;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+.inline-form {
+    display: inline-block;
+}
+
+.cart-count {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background-color: red;
+    color: white;
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 50%;
+    font-weight: bold;
+}
+.top-cart {
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.top-cart a {
+    position: relative;
+    display: inline-block;
+}
+
+.cart-image {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+
